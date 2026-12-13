@@ -1,0 +1,24 @@
+networks:
+  default:
+    name: caddy
+    external: true
+
+volumes:
+  data:
+
+services:
+  marinara:
+    image: ghcr.io/pasta-devs/marinara-engine:2.5.3-lite@sha256:ca56c8d426eddb435fed86623eeda49189d4db919721dad10d4d1423f625d12c
+    # As upstream does: the entrypoint is a Node script as PID 1, which never reaps orphaned processes
+    init: true
+    env_file: secrets.env
+    environment:
+      # Also admits the hostname, which Marinara otherwise rejects with 421 as a DNS rebinding guard
+      CSRF_TRUSTED_ORIGINS: https://marinara.echocharlie.xyz
+    volumes:
+      - data:/app/data
+    deploy:
+      labels:
+        caddy: marinara.echocharlie.xyz
+        caddy.reverse_proxy: marinara:7860
+        caddy.import: dns
