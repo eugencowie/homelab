@@ -11,7 +11,7 @@ volumes:
 
 services:
   dococd:
-    image: ghcr.io/kimdre/doco-cd:0.134.0@sha256:1d40f570403689c762c63009ade3d5d0dc24595bf40f9629a8ab3865e4ddb768
+    image: ghcr.io/kimdre/doco-cd:0.145.1@sha256:33a8660fdc6670fcbdb101020d80b4a852b0ee86febc0ba9bba2ba0dcfd21173
     environment:
       POLL_CONFIG: |
         - url: https://github.com/eugencowie/homelab.git
