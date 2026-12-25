@@ -47,7 +47,7 @@ url_api = "https://api.github.com/repos/FiloSottile/age/releases/assets/81776540
 provenance = "github-attestations"
 
 [[tools.ansible]]
-version = "14.6.0"
+version = "15.1.0"
 backend = "pypi:ansible"
 
 [tools.ansible.options]
