@@ -55,6 +55,45 @@ expose = '["ansible-core"]'
 uvx = "true"
 uvx_args = "--with-executables-from ansible-core,ansible-lint"
 
+[[tools.arbitre]]
+version = "3.1.0"
+backend = "packslip:github.com/jdx/arbitre"
+
+[tools.arbitre."platforms.linux-arm64"]
+checksum = "sha256:e0adaa491c40591e6220c27c305124bcf9dde8d0c8dfd9264965a92e7b893156"
+url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_arm64.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
+
+[tools.arbitre."platforms.linux-arm64-musl"]
+checksum = "sha256:e0adaa491c40591e6220c27c305124bcf9dde8d0c8dfd9264965a92e7b893156"
+url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_arm64.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
+
+[tools.arbitre."platforms.linux-x64"]
+checksum = "sha256:158fc62366da34cf3461e2b606ca64026c62bbc1c85b2e4b97d31a64ed9a13e9"
+url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_amd64.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
+
+[tools.arbitre."platforms.linux-x64-musl"]
+checksum = "sha256:158fc62366da34cf3461e2b606ca64026c62bbc1c85b2e4b97d31a64ed9a13e9"
+url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_linux_amd64.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
+
+[tools.arbitre."platforms.macos-arm64"]
+checksum = "sha256:930459d98e3006c5d1db3758971975f080d2e49600415a48c856d95f023f52e4"
+url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_arm64.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
+
+[tools.arbitre."platforms.macos-x64"]
+checksum = "sha256:577a2c74be1db0b5051e024729a4c13ed2502eeb9cd6c3e703c5f6d57ba8cfcc"
+url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_darwin_amd64.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
+
+[tools.arbitre."platforms.windows-x64"]
+checksum = "sha256:90d7462c40342aff12c4205a388a400aa91ebeda896801b99ade879dbbd8f2fa"
+url = "https://github.com/jdx/arbitre/releases/download/v3.1.0/arbitre_3.1.0_windows_amd64.zip"
+signer = "sigstore-oidc:https://github.com/jdx/arbitre/.github/workflows/release-v3.yaml"
+
 [[tools.docker-compose]]
 version = "5.8.1"
 backend = "github:docker/compose"
@@ -100,52 +139,6 @@ checksum = "sha256:7a0e8c884521adfb5dbf7c6250f89172cd7f5cb68ce284c401cc3fe1a116f
 checksum_source = "mise-versions"
 url = "https://github.com/docker/compose/releases/download/v5.8.1/docker-compose-windows-x86_64.exe"
 url_api = "https://api.github.com/repos/docker/compose/releases/assets/800558413"
-
-[[tools.jactionlint]]
-version = "2.6.0"
-backend = "github:jdx/jactionlint"
-
-[tools.jactionlint."platforms.linux-arm64"]
-checksum = "sha256:c726185a85f26d09aa94ea556509a19827979074b35d65f357f3a4947573e934"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.6.0/jactionlint_2.6.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/jactionlint/releases/assets/740515805"
-provenance = "github-attestations"
-
-[tools.jactionlint."platforms.linux-arm64-musl"]
-checksum = "sha256:c726185a85f26d09aa94ea556509a19827979074b35d65f357f3a4947573e934"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.6.0/jactionlint_2.6.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/jactionlint/releases/assets/740515805"
-provenance = "github-attestations"
-
-[tools.jactionlint."platforms.linux-x64"]
-checksum = "sha256:d5400967b8f0d3a5ae9a4cee21f56400a50eb3f05d0cbb4ef17184f17f0760c8"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.6.0/jactionlint_2.6.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/jactionlint/releases/assets/740515801"
-provenance = "github-attestations"
-
-[tools.jactionlint."platforms.linux-x64-musl"]
-checksum = "sha256:d5400967b8f0d3a5ae9a4cee21f56400a50eb3f05d0cbb4ef17184f17f0760c8"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.6.0/jactionlint_2.6.0_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/jactionlint/releases/assets/740515801"
-provenance = "github-attestations"
-
-[tools.jactionlint."platforms.macos-arm64"]
-checksum = "sha256:c3f373c7eac668aacb390b9c802cf4b5e2ad1a11b0b0c0aea6b04ca0cfa0c018"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.6.0/jactionlint_2.6.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/jactionlint/releases/assets/740515965"
-provenance = "github-attestations"
-
-[tools.jactionlint."platforms.macos-x64"]
-checksum = "sha256:aa89c49ad5c9530f2308f18333166050f97f14d420f478a8225d043bef1e2cab"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.6.0/jactionlint_2.6.0_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/jactionlint/releases/assets/740515909"
-provenance = "github-attestations"
-
-[tools.jactionlint."platforms.windows-x64"]
-checksum = "sha256:e939dd8c0eeeb620e70d30aa9aa21c671be078876660a831a82d07e372f0fa4d"
-url = "https://github.com/jdx/jactionlint/releases/download/v2.6.0/jactionlint_2.6.0_windows_amd64.zip"
-url_api = "https://api.github.com/repos/jdx/jactionlint/releases/assets/740516065"
-provenance = "github-attestations"
 
 [[tools.python]]
 version = "3.14.7"

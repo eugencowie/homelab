@@ -19,7 +19,7 @@ run = "ansible all -m ping"
 [tasks.lint]
 description = "Lint workflows, playbook and stacks"
 run = [
-  "jactionlint",
+  "arbitre",
   "ansible-lint site.yml",
   'for file in stacks/*/compose.yaml; do docker-compose --file "$file" config --quiet --no-interpolate || exit 1; done',
 ]
