@@ -8,7 +8,7 @@ volumes:
 
 services:
   marinara:
-    image: ghcr.io/pasta-devs/marinara-engine:2.5.3-lite@sha256:ca56c8d426eddb435fed86623eeda49189d4db919721dad10d4d1423f625d12c
+    image: ghcr.io/pasta-devs/marinara-engine:2.5.4-lite@sha256:798f6fa1e74d183d92b384c0402214ad8c981fee44afcc79cdce7efe8c80f15c
     # As upstream does: the entrypoint is a Node script as PID 1, which never reaps orphaned processes
     init: true
     env_file: secrets.env
