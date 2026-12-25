@@ -3,7 +3,7 @@ age = "latest"
 python = "3.14"
 ansible = { version = "latest", uvx = true, uvx_args = "--with-executables-from ansible-core,ansible-lint" }
 docker-compose = "latest"
-jactionlint = "latest"
+arbitre = "latest"
 shellcheck = "latest"
 sops = "latest"
 uv = "latest"
@@ -19,7 +19,7 @@ run = "ansible all -m ping"
 [tasks.lint]
 description = "Lint workflows, playbook and stacks"
 run = [
-  "jactionlint",
+  "arbitre",
   "ansible-lint site.yml",
   'for file in stacks/*/compose.yaml; do docker-compose --file "$file" config --quiet --no-interpolate || exit 1; done',
 ]
